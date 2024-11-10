@@ -1,0 +1,8 @@
+[user]
+    name = swc_r4v3n7x
+    email = swc.r4v3n7x@example.com
+[core]
+    editor = vim
+[alias]
+    co = checkout
+    br = branch
